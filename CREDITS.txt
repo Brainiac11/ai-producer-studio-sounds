@@ -1,0 +1,56 @@
+REAL INSTRUMENTS: WHERE THE RECORDINGS COME FROM
+
+You may use these sounds in any music, including music you sell, with nothing to pay and nobody to ask.
+Thank you to everyone who recorded them and gave them away.
+
+Every recording here is in the public domain: under CC0 1.0 (the text is in LICENSE), or, for the concert grand,
+dedicated by its author. Overdub (https://github.com/overdubstudio/overdub, commit 68ddf3bde826) chose, trimmed,
+levelled and packed them. No recording was changed after that.
+
+Versilian Studios asks that its orchestral recordings are not sold as samples. This pack is free: please keep it free.
+
+Concert grand
+  Salamander Grand Piano V3 by Alexander Holm: a Yamaha C5. Mapped by kinwie, retuned by Markus Fiedler.
+  Public domain since 4 March 2022: https://rytmenpinne.wordpress.com/2022/03/04/good-news-everyone/
+  The copy used still carries the licence it had before that, CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+  https://github.com/sfzinstruments/SalamanderGrandPiano  3382bf9496bba2486f5ab0de55a264d1dfc38404
+
+Upright piano
+  Upright Piano KW by FreePats: a Kawai in Inma Martinez de Miguel's living room, recorded by Gonzalo and Roberto. CC0.
+  https://github.com/freepats/upright-piano-KW  570f6c60ed2eff67accad3b85d5b452e57a3ad28
+
+Vibraphone, hand percussion
+  VCSL, the Versilian Community Sample Library, by Versilian Studios (Sam Gossner). CC0.
+  https://github.com/sgossner/VCSL  c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e
+
+String section, flute, trumpet
+  VS Chamber Orchestra 2: Community Edition by Versilian Studios (Sam Gossner) and Ivy Audio (Simon Dalzell). CC0.
+  https://versilian-studios.com/vsco-community/
+  https://github.com/sgossner/VSCO-2-CE  440300901dfe9275fd84e0b7763af1f8443ae62e
+
+Hollow-body guitar
+  Black And Green Guitars by Karoryfer Samples, recorded by Brian Wood. CC0.
+  https://github.com/sfzinstruments/karoryfer.black-and-green-guitars  b3b3249d37dc977a1a297bd2dc053e6d9b6b805c
+
+Fingered bass
+  Black And Blue Basses by Karoryfer Samples. CC0.
+  https://github.com/sfzinstruments/karoryfer.black-and-blue-basses  6e7d674cdb41be7a54dbccb15472401ad01099b9
+
+Cello
+  Karoryfer x bigcat cello by Karoryfer Samples and bigcat instruments, played by Kamila Borowiak. CC0.
+  https://github.com/sfzinstruments/karoryfer-bigcat.cello  6fd75fbfc1dbb3109bf26220ba1adea46188a18b
+
+Baritone sax
+  Bear Sax by Karoryfer Samples: a 1926 Conn. CC0.
+  https://github.com/sfzinstruments/karoryfer.bear-sax  7abb3c652525a15dfac80e1b5dfbba9964ee568f
+
+Jazz kit
+  Virtuosity Drums by Versilian Studios, played by Austin McMahon at Virtuosity Musical Instruments, Boston. CC0.
+  https://github.com/sfzinstruments/virtuosity_drums  9f04cf9a734527edfbb0a4eee1f674e45bbf71bc
+
+Brush kit, rock kit
+  Big Rusty Drums by Karoryfer Samples: a kit made by Zygmunt Szpaderski in Poland. CC0.
+  https://github.com/sfzinstruments/karoryfer.big-rusty-drums  f07ce00df34a46b6b08375be56fe116cf15782bc
+
+The installer unpacks the files with code from Overdub, Copyright (c) 2026 AJ Smith, under the MIT License in
+files/OVERDUB-LICENSE.txt, inside the download.
